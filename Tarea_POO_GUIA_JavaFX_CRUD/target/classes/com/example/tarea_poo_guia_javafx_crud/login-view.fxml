@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<?import javafx.scene.control.Button?>
+<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.tarea_poo_guia_javafx_crud.LoginController">
+    <padding>
+        <Insets bottom="20.0" left="40.0" right="40.0" top="20.0"/>
+    </padding>
+
+    <Label text="Sistema de Natación">
+        <font>
+            <Font name="System Bold" size="18.0" />
+        </font>
+    </Label>
+    <Label text="Inicio de Sesión" />
+
+    <TextField fx:id="txtUsuario" promptText="Usuario (ej. admin)" />
+    <PasswordField fx:id="txtPassword" promptText="Contraseña (ej. 1234)" />
+
+    <VBox spacing="10.0" alignment="CENTER">
+        <Button text="Ingresar" onAction="#onIngresarClick" prefWidth="100"/>
+        <Button text="Salir" onAction="#onSalirClick" prefWidth="100"/>
+    </VBox>
+</VBox>
